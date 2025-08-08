@@ -24,6 +24,7 @@ public class Library {
         return instance;
     }
 
+    //addItem
     public void addItem(LibraryItem item) { items.add(item); }
     public void removeItem(LibraryItem item) { items.remove(item); }
 
